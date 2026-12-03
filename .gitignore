@@ -1,0 +1,41 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+.vite/
+.DS_Store
+.idea/
+.vscode/
+
+# Uploaded documents and local storage
+backend/storage/uploads/
+backend/storage/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment
+.venv/
+venv/
+
+# Uploaded files and local data
+backend/storage/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pdf
